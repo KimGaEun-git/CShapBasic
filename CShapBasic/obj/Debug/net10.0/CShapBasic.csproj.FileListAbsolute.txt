@@ -1,0 +1,16 @@
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\bin\Debug\net10.0\CShapBasic.exe
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\bin\Debug\net10.0\CShapBasic.deps.json
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\bin\Debug\net10.0\CShapBasic.runtimeconfig.json
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\bin\Debug\net10.0\CShapBasic.runtimeconfig.dev.json
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\bin\Debug\net10.0\CShapBasic.dll
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\bin\Debug\net10.0\CShapBasic.pdb
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\CShapBasic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\CShapBasic.AssemblyInfoInputs.cache
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\CShapBasic.AssemblyInfo.cs
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\CShapBasic.csproj.CoreCompileInputs.cache
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\CShapBasic.dll
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\refint\CShapBasic.dll
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\CShapBasic.pdb
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\CShapBasic.genruntimeconfig.cache
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\ref\CShapBasic.dll
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\CShapBasic\obj\Debug\net10.0\CShapBasic.csproj.Up2Date

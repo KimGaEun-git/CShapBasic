@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="Condition/Condition.csproj" />
   <Project Path="CShapBasic/CShapBasic.csproj" />
+  <Project Path="MachineMonitor/MachineMonitor.csproj" />
+  <Project Path="Variables/Variables.csproj" />
 </Solution>

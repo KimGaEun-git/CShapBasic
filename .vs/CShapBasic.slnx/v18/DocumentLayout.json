@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\Ezenic\\Desktop\\Project1\\CShapBasic\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{52D2B817-3D2E-45DB-A00C-0F9F069D6314}|MachineMonitor\\MachineMonitor.csproj|c:\\users\\ezenic\\desktop\\project1\\cshapbasic\\machinemonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52D2B817-3D2E-45DB-A00C-0F9F069D6314}|MachineMonitor\\MachineMonitor.csproj|solutionrelative:machinemonitor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004D6788-A0E1-4B38-9A69-35ADBFD7961A}|Variables\\Variables.csproj|c:\\users\\ezenic\\desktop\\project1\\cshapbasic\\variables\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004D6788-A0E1-4B38-9A69-35ADBFD7961A}|Variables\\Variables.csproj|solutionrelative:variables\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CF56996-F499-4DA9-8021-F863D390B919}|Condition\\Condition.csproj|c:\\users\\ezenic\\desktop\\project1\\cshapbasic\\condition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CF56996-F499-4DA9-8021-F863D390B919}|Condition\\Condition.csproj|solutionrelative:condition\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3C892798-B9D9-4FE1-9051-DB89035C2C25}|CShapBasic\\CShapBasic.csproj|c:\\users\\ezenic\\desktop\\project1\\cshapbasic\\cshapbasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3C892798-B9D9-4FE1-9051-DB89035C2C25}|CShapBasic\\CShapBasic.csproj|solutionrelative:cshapbasic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -14,17 +26,59 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ezenic\\Desktop\\Project1\\CShapBasic\\Condition\\Program.cs",
+              "RelativeDocumentMoniker": "Condition\\Program.cs",
+              "ToolTip": "C:\\Users\\Ezenic\\Desktop\\Project1\\CShapBasic\\Condition\\Program.cs",
+              "RelativeToolTip": "Condition\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwDUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T08:34:58.459Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ezenic\\Desktop\\Project1\\CShapBasic\\Variables\\Program.cs",
+              "RelativeDocumentMoniker": "Variables\\Program.cs",
+              "ToolTip": "C:\\Users\\Ezenic\\Desktop\\Project1\\CShapBasic\\Variables\\Program.cs",
+              "RelativeToolTip": "Variables\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T06:33:33.405Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ezenic\\Desktop\\Project1\\CShapBasic\\MachineMonitor\\Program.cs",
+              "RelativeDocumentMoniker": "MachineMonitor\\Program.cs",
+              "ToolTip": "C:\\Users\\Ezenic\\Desktop\\Project1\\CShapBasic\\MachineMonitor\\Program.cs",
+              "RelativeToolTip": "MachineMonitor\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAcwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T05:53:15.9Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Ezenic\\Desktop\\Project1\\CShapBasic\\CShapBasic\\Program.cs",
               "RelativeDocumentMoniker": "CShapBasic\\Program.cs",
               "ToolTip": "C:\\Users\\Ezenic\\Desktop\\Project1\\CShapBasic\\CShapBasic\\Program.cs",
               "RelativeToolTip": "CShapBasic\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T04:42:17.356Z",
               "EditorCaption": "",

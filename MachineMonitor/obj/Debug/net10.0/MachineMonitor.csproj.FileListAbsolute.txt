@@ -1,0 +1,17 @@
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\bin\Debug\net10.0\MachineMonitor.exe
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\bin\Debug\net10.0\MachineMonitor.deps.json
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\bin\Debug\net10.0\MachineMonitor.runtimeconfig.json
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\bin\Debug\net10.0\MachineMonitor.runtimeconfig.dev.json
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\bin\Debug\net10.0\MachineMonitor.dll
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\bin\Debug\net10.0\MachineMonitor.pdb
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\MachineMonitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\MachineMonitor.AssemblyInfoInputs.cache
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\MachineMonitor.AssemblyInfo.cs
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\MachineMonitor.csproj.CoreCompileInputs.cache
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\MachineMonitor.sourcelink.json
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\MachineMonitor.dll
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\refint\MachineMonitor.dll
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\MachineMonitor.pdb
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\MachineMonitor.genruntimeconfig.cache
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\ref\MachineMonitor.dll
+C:\Users\Ezenic\Desktop\Project1\CShapBasic\MachineMonitor\obj\Debug\net10.0\MachineM.8F738579.Up2Date
